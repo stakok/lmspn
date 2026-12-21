@@ -9,7 +9,7 @@ Hoai Vu Pham<sup>1</sup>, Hai Leong Chieu<sup>2</sup>, and Kian Ming A. Chai<sup
 
 [Paper (PDF)](https://www.isca-archive.org/interspeech_2014/cheng14_interspeech.pdf) |
 [ISCA Archive](https://www.isca-archive.org/interspeech_2014/cheng14_interspeech.html) |
-[Implementation FAQ](https://github.com/stakok/lmspn)
+[Implementation](https://github.com/stakok/lmspn)
 
 ## Overview
 
